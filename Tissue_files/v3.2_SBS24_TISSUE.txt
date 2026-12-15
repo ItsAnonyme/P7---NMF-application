@@ -1,0 +1,22 @@
+#Only high confidence data is provided, i.e., samples with >0.90 reconstruction accuracy and at least 10 mutations attributed to the specific SBS signature.
+Study	Cancer.Types	Scale	Sample.Names	Sample.Accuracy	SBS24.Mutations
+PCAWG-WGS	Biliary-AdenoCA	genome	SP117712	0.948	2618
+PCAWG-WGS	Liver-HCC	genome	SP49591	0.988	3852
+nonPCAWG-WGS	Liver-HCC	genome	Sample029	0.943	1900
+nonPCAWG-WGS	Liver-HCC	genome	Sample035	0.94	801
+nonPCAWG-WGS	Liver-HCC	genome	Sample067	0.979	1793
+nonPCAWG-WGS	Liver-HCC	genome	Sample090	0.964	2040
+nonPCAWG-WGS	Liver-HCC	genome	Sample113	0.964	884
+nonPCAWG-WGS	Liver-HCC	genome	Sample169	0.965	1018
+nonPCAWG-WGS	Liver-HCC	genome	mod_sample115	0.963	367
+nonPCAWG-WGS	Liver-HCC	genome	mod_sample126	0.929	347
+nonPCAWG-WGS	Liver-HCC	genome	mod_sample62	0.934	375
+nonPCAWG-WGS	Liver-HCC	genome	sample181	0.941	446
+nonPCAWG-WGS	Liver-HCC	genome	sample182	0.933	593
+nonPCAWG-WGS	Liver-HCC	genome	sample203	0.93	1414
+TCGA-WES	Liver-HCC	exome	TCGA-CC-A7II-01A-11D-A33K-10	0.93	129
+nonPCAWG-WES	Liver-HCC	exome	CHC1154T	0.95	171
+nonPCAWG-WES	Liver-HCC	exome	CHC1211T	0.927	141
+nonPCAWG-WES	Liver-HCC	exome	CHC1704T	0.968	391
+nonPCAWG-WES	Liver-HCC	exome	CHC1754T	0.963	228
+nonPCAWG-WES	Liver-HCC	exome	3206A7_009_T	0.921	262

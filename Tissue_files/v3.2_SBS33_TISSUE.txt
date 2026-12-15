@@ -1,0 +1,8 @@
+#Only high confidence data is provided, i.e., samples with >0.90 reconstruction accuracy and at least 10 mutations attributed to the specific SBS signature.
+Study	Cancer.Types	Scale	Sample.Names	Sample.Accuracy	SBS33.Mutations
+PCAWG-WGS	Head-SCC	genome	SP32958	0.994	3321
+PCAWG-WGS	Prost-AdenoCA	genome	SP112779	0.972	1268
+TCGA-WES	Cervix	exome	TCGA-C5-A8ZZ-01A-11D-A37N-09	0.94	35
+TCGA-WES	Cervix	exome	TCGA-VS-A9UV-01A-11D-A42O-09	0.934	34
+TCGA-WES	Head-SCC	exome	TCGA-BB-A6UM-01A-12D-A34J-08	0.964	24
+TCGA-WES	Head-SCC	exome	TCGA-CN-A6V6-01A-12D-A34J-08	0.937	25

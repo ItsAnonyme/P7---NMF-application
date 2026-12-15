@@ -1,0 +1,5 @@
+#Only high confidence data is provided, i.e., samples with >0.90 reconstruction accuracy and at least 10 mutations attributed to the specific SBS signature.
+Study	Cancer.Types	Scale	Sample.Names	Sample.Accuracy	SBS32.Mutations
+PCAWG-WGS	Biliary-AdenoCA	genome	SP117017	0.951	2187
+PCAWG-WGS	Myeloid-MDS/MPN	genome	SP116878	0.958	295
+nonPCAWG-WES	Head-SCC	exome	V-112	0.941	100

@@ -1,0 +1,10 @@
+#Only high confidence data is provided, i.e., samples with >0.90 reconstruction accuracy and at least 10 mutations attributed to the specific SBS signature.
+Study	Cancer.Types	Scale	Sample.Names	Sample.Accuracy	SBS23.Mutations
+PCAWG-WGS	CNS-PiloAstro	genome	SP79282	0.981	396
+PCAWG-WGS	CNS-PiloAstro	genome	SP79336	0.965	182
+PCAWG-WGS	Myeloid-MDS/MPN	genome	SP116794	0.95	92
+PCAWG-WGS	Myeloid-MDS/MPN	genome	SP116795	0.916	60
+PCAWG-WGS	Myeloid-MDS/MPN	genome	SP116881	0.937	190
+nonPCAWG-WES	Liver-HCC	exome	CHC892T	0.999	6164
+nonPCAWG-WES	Liver-HCC	exome	HCC174T	0.987	704
+nonPCAWG-WES	Liver-HCC	exome	9227_T	0.993	1087

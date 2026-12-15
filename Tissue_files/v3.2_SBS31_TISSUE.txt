@@ -1,0 +1,7 @@
+#Only high confidence data is provided, i.e., samples with >0.90 reconstruction accuracy and at least 10 mutations attributed to the specific SBS signature.
+Study	Cancer.Types	Scale	Sample.Names	Sample.Accuracy	SBS31.Mutations
+PCAWG-WGS	Liver-HCC	genome	SP112186	0.955	2960
+PCAWG-WGS	Myeloid-AML	genome	SP127706	0.985	3185
+nonPCAWG-WGS	Panc-AdenoCA	genome	8012341	0.989	7107
+TCGA-WES	CNS-GBM	exome	TCGA-76-4929-01A-01D-1486-08	0.947	53
+nonPCAWG-WES	Skin-Melanoma	exome	SKCM-JWCI-WGS-20-Tumor	0.937	96

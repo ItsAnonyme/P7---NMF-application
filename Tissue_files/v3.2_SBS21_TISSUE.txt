@@ -1,0 +1,15 @@
+#Only high confidence data is provided, i.e., samples with >0.90 reconstruction accuracy and at least 10 mutations attributed to the specific SBS signature.
+Study	Cancer.Types	Scale	Sample.Names	Sample.Accuracy	SBS21.Mutations
+PCAWG-WGS	Biliary-AdenoCA	genome	SP99325	0.98	45645
+PCAWG-WGS	Stomach-AdenoCA	genome	SP84392	0.985	14894
+PCAWG-WGS	Stomach-AdenoCA	genome	SP84439	0.953	77114
+nonPCAWG-WGS	Breast	genome	PD24320a	0.944	5381
+TCGA-WES	Head-SCC	exome	TCGA-F7-A624-01A-22D-A30E-08	0.979	1417
+TCGA-WES	Stomach-AdenoCA	exome	TCGA-BR-4361-01A-01D-1158-08	0.971	923
+TCGA-WES	Stomach-AdenoCA	exome	TCGA-CG-5721-01A-11D-1600-08	0.983	2680
+TCGA-WES	Stomach-AdenoCA	exome	TCGA-HU-A4H4-01A-21D-A25D-08	0.984	160
+TCGA-WES	Uterus-AdenoCA	exome	TCGA-AX-A063-01A-11W-A027-09	0.942	334
+TCGA-WES	Uterus-AdenoCA	exome	TCGA-AX-A2HJ-01A-11D-A17D-09	0.901	790
+TCGA-WES	Uterus-AdenoCA	exome	TCGA-D1-A15X-01A-11D-A122-09	0.96	600
+TCGA-WES	Uterus-AdenoCA	exome	TCGA-DI-A1BU-01A-11D-A135-09	0.961	6292
+nonPCAWG-WES	ColoRect-AdenoCA	exome	Gp2D	0.971	1824

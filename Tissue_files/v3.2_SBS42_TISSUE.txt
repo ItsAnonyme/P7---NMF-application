@@ -1,0 +1,15 @@
+#Only high confidence data is provided, i.e., samples with >0.90 reconstruction accuracy and at least 10 mutations attributed to the specific SBS signature.
+Study	Cancer.Types	Scale	Sample.Names	Sample.Accuracy	SBS42.Mutations
+TCGA-WES	Myeloid-AML	exome	TCGA-AB-2805-03B-01W-0728-08	0.903	34
+TCGA-WES	Lymph-BNHL	exome	TCGA-FA-A6HO-01A-11D-A31X-10	0.905	33
+TCGA-WES	Lymph-BNHL	exome	TCGA-FA-A7DS-01A-11D-A382-10	0.901	67
+TCGA-WES	Ovary-AdenoCA	exome	TCGA-24-1565-01A-01W-0551-08	0.923	20
+TCGA-WES	Prost-AdenoCA	exome	TCGA-XQ-A8TB-01A-11D-A364-08	0.932	14
+nonPCAWG-WES	Biliary-AdenoCA	exome	BD114T	0.988	2622
+nonPCAWG-WES	Biliary-AdenoCA	exome	Case1(CHCOSK001)	0.993	1840
+nonPCAWG-WES	Biliary-AdenoCA	exome	Case2(CHCOSK003)	0.938	163
+nonPCAWG-WES	Biliary-AdenoCA	exome	Case3(CHCOSK004)	0.991	848
+nonPCAWG-WES	Biliary-AdenoCA	exome	Case4(CHCOSK005)	0.995	2337
+nonPCAWG-WES	CNS-GBM	exome	SJHGG093_A	0.907	78
+nonPCAWG-WES	Eso-SCC	exome	ESCC_BICR_004T	0.937	18
+nonPCAWG-WES	Prost-AdenoCA	exome	PR-09-5630	0.921	21

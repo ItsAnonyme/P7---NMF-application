@@ -1,0 +1,25 @@
+#Only high confidence data is provided, i.e., samples with >0.90 reconstruction accuracy and at least 10 mutations attributed to the specific SBS signature.
+Study	Cancer.Types	Scale	Sample.Names	Sample.Accuracy	SBS35.Mutations
+PCAWG-WGS	Liver-HCC	genome	SP107071	0.977	2475
+PCAWG-WGS	Liver-HCC	genome	SP107111	0.983	2185
+PCAWG-WGS	Liver-HCC	genome	SP112174	0.963	769
+PCAWG-WGS	Liver-HCC	genome	SP50097	0.967	7231
+PCAWG-WGS	Liver-HCC	genome	SP99061	0.979	7012
+PCAWG-WGS	Liver-HCC	genome	SP99109	0.971	5665
+PCAWG-WGS	Liver-HCC	genome	SP50113	0.983	8668
+PCAWG-WGS	Liver-HCC	genome	SP50121	0.966	1263
+PCAWG-WGS	Liver-HCC	genome	SP50133	0.976	906
+PCAWG-WGS	Liver-HCC	genome	SP50163	0.97	2091
+PCAWG-WGS	Ovary-AdenoCA	genome	SP102143	0.983	1072
+nonPCAWG-WGS	Ewings	genome	EW280	0.936	288
+nonPCAWG-WGS	Liver-HCC	genome	Sample034	0.96	3021
+nonPCAWG-WGS	Liver-HCC	genome	mod_sample62	0.934	387
+nonPCAWG-WGS	Liver-HCC	genome	sample26	0.949	888
+nonPCAWG-WGS	Liver-HCC	genome	sample261	0.951	597
+nonPCAWG-WGS	Liver-HCC	genome	sample266	0.929	1120
+nonPCAWG-WGS	Liver-HCC	genome	sample276	0.952	453
+nonPCAWG-WGS	Liver-HCC	genome	sample32	0.956	930
+nonPCAWG-WGS	Liver-HCC	genome	sample38	0.942	449
+nonPCAWG-WGS	Liver-HCC	genome	sample60	0.947	730
+nonPCAWG-WGS	Sarcoma-bone	genome	IC280T_WGS	0.936	288
+nonPCAWG-WES	Biliary-AdenoCA	exome	5	0.909	74
